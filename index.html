@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10101b">
+  <title>FF TOP UP MAX | Free Fire Top-Up</title>
+  <meta name="description" content="FF TOP UP MAX — Free Fire diamond top-up store.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">⚡</span><span>FF TOP UP <b>MAX</b><small>FREE FIRE TOP-UP STORE</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav"><a href="#packages">Packages</a><a href="#how">How it works</a><a href="#track">Track order</a><a href="#support">Support</a></nav>
+    <a class="login-link" href="#order">Get started ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> FAST • SIMPLE • SECURE</div>
+        <h1>LEVEL UP<br><em>YOUR GAME.</em></h1>
+        <p>Top up Free Fire diamonds with a smooth, simple order experience.</p>
+        <a class="primary-btn" href="#packages">Explore diamond packs <span>→</span></a>
+        <div class="trust-row"><span>✦ Clear pricing</span><span>✦ Order updates</span><span>✦ Human support</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="diamond">◆</div>
+        <div class="art-caption"><b>DIAMOND</b><span>TOP-UP ZONE</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR PACK</div><h2>Diamond packages</h2></div><span class="currency">Currency: USD ($)</span></div>
+      <div class="notice">Demo prices are placeholders. Set your real selling prices in <code>app.js</code> before publishing.</div>
+      <div class="package-grid" id="packageGrid"></div>
+    </section>
+
+    <section class="section order-section" id="order">
+      <div class="section-heading"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Place your order</h2></div></div>
+      <form id="orderForm" class="order-card">
+        <div class="form-grid">
+          <label>Free Fire Player UID<input id="playerUid" inputmode="numeric" placeholder="Enter your Player UID" required></label>
+          <label>Contact email<input id="email" type="email" placeholder="you@example.com" required></label>
+        </div>
+        <label>Selected package<select id="selectedPackage" required><option value="">Choose a diamond package</option></select></label>
+        <label>Payment method<select id="paymentMethod" required><option value="">Select payment method</option><option>Manual payment (setup required)</option></select></label>
+        <p class="small-note">This starter is a front-end demo. It does not collect money or verify payments. Connect a trusted payment gateway and server-side verification before accepting real orders.</p>
+        <button class="primary-btn full" type="submit">Create demo order <span>→</span></button>
+        <div id="orderResult" class="result" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="section steps" id="how">
+      <div class="eyebrow">SIMPLE PROCESS</div><h2>How it works</h2>
+      <div class="step-grid">
+        <article><span>01</span><h3>Choose a pack</h3><p>Select the diamond package you want.</p></article>
+        <article><span>02</span><h3>Enter your UID</h3><p>Double-check your Player UID before ordering.</p></article>
+        <article><span>03</span><h3>Confirm securely</h3><p>Payment and order status will be confirmed by the store.</p></article>
+      </div>
+    </section>
+
+    <section class="section track" id="track">
+      <div><div class="eyebrow">ORDER UPDATES</div><h2>Track your order</h2><p>Order tracking will be enabled when the backend is connected.</p></div>
+      <div class="track-box"><span class="track-icon">⌕</span><div><b>Tracking coming soon</b><small>Firebase order database will power this section.</small></div></div>
+    </section>
+  </main>
+
+  <footer id="support"><a class="brand" href="#"><span class="brand-mark">⚡</span><span>FF TOP UP <b>MAX</b><small>FREE FIRE TOP-UP STORE</small></span></a><p>Independent fan-operated top-up store. Not affiliated with or endorsed by Garena or Free Fire.</p><small>© <span id="year"></span> FF TOP UP MAX. All rights reserved.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
